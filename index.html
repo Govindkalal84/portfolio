@@ -533,23 +533,25 @@
                             </div>
                             <h3 class="project-title">Salon Service Booking Platform</h3>
                             <p class="project-desc">
-                                Enterprise-grade microservices appointment platform featuring API Gateway, Eureka discovery, dynamic catalog management, and asynchronous RabbitMQ alerts. Concurrency-safe scheduling engine with <code>@Transactional</code> isolation and row-level locking guarantees <strong>0 double-booking collisions</strong> under concurrent load.
+                                Enterprise-grade microservices appointment platform built on <strong>10 Spring Boot microservices</strong> with API Gateway, Eureka discovery, multi-provider <strong>OAuth2 login</strong> (Google, GitHub, LinkedIn) with Customer/Salon Owner role selection &amp; HS256 JWT fallback, <strong>Razorpay &amp; PhonePe UPI QR</strong> multi-split escrow payments, and asynchronous RabbitMQ (CloudAMQP SSL) alerts. Concurrency-safe <code>@Transactional</code> row-level locking guarantees <strong>0 double-booking collisions</strong>.
                             </p>
                             <div class="project-features-list">
-                                <span>✔ 8 Loosely-coupled microservices</span>
-                                <span>✔ OAuth2 social login (Google, GitHub, LinkedIn) &amp; JWT</span>
-                                <span>✔ RabbitMQ event notifications</span>
-                                <span>✔ Multi-container Docker Compose</span>
+                                <span>✔ 10 Spring Boot microservices + React 19 / TypeScript frontend</span>
+                                <span>✔ OAuth2 social login (Google, GitHub, LinkedIn) &amp; dual-role JWT auth</span>
+                                <span>✔ Razorpay Gateway, PhonePe UPI QR &amp; three-party escrow settlements</span>
+                                <span>✔ RabbitMQ (CloudAMQP SSL) alerts &amp; Docker Compose / Render / Vercel</span>
                             </div>
                             <div class="project-tech">
                                 <span>Java 17</span>
                                 <span>Spring Boot 3</span>
                                 <span>Eureka</span>
                                 <span>OAuth2/JWT</span>
+                                <span>Razorpay &amp; UPI</span>
                                 <span>RabbitMQ</span>
                                 <span>Docker</span>
                                 <span>MySQL</span>
-                                <span>React.js</span>
+                                <span>React 19</span>
+                                <span>TypeScript</span>
                             </div>
                             <div class="project-actions">
                                 <a href="https://salon-service-project.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-live">
