@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Govind Sadhanande - Java Backend & Full Stack Developer Portfolio. Specializing in scalable Spring Boot microservices, gRPC, Kafka, Docker, and React.js.">
-    <meta name="keywords" content="Govind Sadhanande, Java Backend Developer, Full Stack Developer, Spring Boot, Microservices, React, Docker, Kafka, gRPC, MySQL, Bengaluru">
+    <meta name="description" content="Govind Sadhanande - Java Backend & Full Stack Developer Portfolio. Specializing in scalable Spring Boot microservices, real-time WebSocket trading platforms, gRPC, Kafka, OAuth2, Docker, Next.js, and React.js.">
+    <meta name="keywords" content="Govind Sadhanande, Java Backend Developer, Full Stack Developer, Java 21, Spring Boot, Microservices, Next.js, TypeScript, React, WebSocket, OAuth2, TradingView, Docker, Kafka, gRPC, PostgreSQL, MySQL, Bengaluru">
     <meta name="author" content="Govind Sadhanande">
     <title>Govind Sadhanande | Java Backend & Full Stack Developer</title>
     
@@ -94,7 +94,7 @@
                     I engineer <span class="typing-text" id="typing-text"></span><span class="typed-cursor">|</span>
                 </h2>
                 <p class="hero-description">
-                    Results-driven Java Backend & Full Stack Developer building scalable RESTful web applications, distributed microservices, and concurrency-safe transaction engines using <strong>Java 17, Spring Boot, Hibernate, MySQL, and React.js</strong>.
+                    Results-driven Java Backend & Full Stack Developer building scalable RESTful APIs, real-time WebSocket streaming platforms, distributed microservices, and concurrency-safe transaction engines using <strong>Java 17 / 21, Spring Boot, PostgreSQL, MySQL, Next.js, and React.js</strong>.
                 </p>
                 <div class="hero-cta">
                     <a href="#projects" class="btn btn-primary" id="cta-work">
@@ -194,7 +194,7 @@
                             <div class="about-image-glow"></div>
                             <div class="about-badge-floating">
                                 <span class="badge-icon">⚡</span>
-                                <span>Java 17 • Spring Boot</span>
+                                <span>Java 21 • Spring Boot</span>
                             </div>
                         </div>
                     </div>
@@ -216,15 +216,15 @@
                             <div class="highlight-item">
                                 <div class="highlight-icon">🏛️</div>
                                 <div>
-                                    <h4>Microservices Architecture</h4>
-                                    <p>Spring Cloud Gateway, Netflix Eureka, RabbitMQ & Docker Compose</p>
+                                    <h4>Microservices &amp; Streaming</h4>
+                                    <p>Spring Cloud Gateway, Netflix Eureka, WebSocket, Kafka, RabbitMQ &amp; Docker Compose</p>
                                 </div>
                             </div>
                             <div class="highlight-item">
                                 <div class="highlight-icon">🛡️</div>
                                 <div>
                                     <h4>Enterprise Security</h4>
-                                    <p>Stateless Spring Security JWT, BCrypt, RBAC & OWASP standards</p>
+                                    <p>OAuth2 (Google, GitHub, LinkedIn), stateless Spring Security JWT, BCrypt, RBAC &amp; OWASP standards</p>
                                 </div>
                             </div>
                             <div class="highlight-item">
@@ -263,11 +263,13 @@
                         </div>
                         <p class="skills-card-desc">Distributed architectures, asynchronous event streaming, and secure RESTful services.</p>
                         <div class="skills-tags-wrap">
-                            <span class="skill-pill">Java 8 / 17</span>
+                            <span class="skill-pill">Java 17 / 21</span>
                             <span class="skill-pill">Spring Boot 3</span>
-                            <span class="skill-pill">Spring Cloud</span>
+                            <span class="skill-pill">Spring Cloud Gateway</span>
                             <span class="skill-pill">Netflix Eureka</span>
                             <span class="skill-pill">Spring Security (JWT)</span>
+                            <span class="skill-pill">OAuth2</span>
+                            <span class="skill-pill">WebSocket</span>
                             <span class="skill-pill">gRPC & Protobuf</span>
                             <span class="skill-pill">Apache Kafka</span>
                             <span class="skill-pill">RabbitMQ</span>
@@ -315,10 +317,12 @@
                         </div>
                         <p class="skills-card-desc">Responsive, dynamic client dashboards built with modern JavaScript and React.</p>
                         <div class="skills-tags-wrap">
+                            <span class="skill-pill">Next.js</span>
                             <span class="skill-pill">React.js</span>
+                            <span class="skill-pill">TypeScript</span>
+                            <span class="skill-pill">Lightweight Charts</span>
                             <span class="skill-pill">Tailwind CSS</span>
                             <span class="skill-pill">JavaScript (ES6+)</span>
-                            <span class="skill-pill">TypeScript</span>
                             <span class="skill-pill">Vite</span>
                             <span class="skill-pill">Axios & Fetch API</span>
                             <span class="skill-pill">HTML5 Canvas</span>
@@ -370,6 +374,152 @@
 
                 <!-- Projects Grid -->
                 <div class="projects-grid" id="projects-grid">
+                    <!-- Featured Project: TradingView Web Platform (Microservices / Full Stack) -->
+                    <div class="project-card project-featured" data-category="microservices fullstack">
+                        <div class="project-image-box project-featured-visual">
+                            <div class="code-visual-preview preview-trading">
+                                <div class="code-terminal-header">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                    <span class="terminal-title">BTCUSDT • 1m • Binance WebSocket</span>
+                                    <span class="trading-live-pill">
+                                        <span class="live-dot-sm"></span>LIVE
+                                    </span>
+                                </div>
+                                <div class="trading-chart-body">
+                                    <div class="trading-ticker-row">
+                                        <span class="ticker-symbol">BTC/USDT</span>
+                                        <span class="ticker-stream">/ws/market • kline_1m</span>
+                                        <span class="ticker-indicators">EMA • BB • RSI • FVG</span>
+                                    </div>
+                                    <svg class="chart-preview-svg" viewBox="0 0 420 175" preserveAspectRatio="none" aria-hidden="true">
+                                        <!-- Grid Lines -->
+                                        <g stroke="rgba(148,163,184,0.12)" stroke-width="1" stroke-dasharray="3 4">
+                                            <line x1="0" y1="30" x2="420" y2="30"></line>
+                                            <line x1="0" y1="68" x2="420" y2="68"></line>
+                                            <line x1="0" y1="106" x2="420" y2="106"></line>
+                                            <line x1="0" y1="142" x2="420" y2="142"></line>
+                                        </g>
+                                        <!-- EMA Gradient Fill -->
+                                        <defs>
+                                            <linearGradient id="emaGrad" x1="0" y1="0" x2="0" y2="1">
+                                                <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"></stop>
+                                                <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"></stop>
+                                            </linearGradient>
+                                        </defs>
+                                        <path d="M12,126 C55,118 82,128 118,104 C154,82 184,92 222,74 C260,56 292,70 330,46 C362,28 386,36 408,24 L408,145 L12,145 Z" fill="url(#emaGrad)"></path>
+                                        <!-- Volume Bars -->
+                                        <g opacity="0.28">
+                                            <rect x="20" y="156" width="8" height="19" fill="#ef4444"></rect>
+                                            <rect x="40" y="150" width="8" height="25" fill="#10b981"></rect>
+                                            <rect x="60" y="159" width="8" height="16" fill="#ef4444"></rect>
+                                            <rect x="80" y="148" width="8" height="27" fill="#10b981"></rect>
+                                            <rect x="100" y="152" width="8" height="23" fill="#10b981"></rect>
+                                            <rect x="120" y="145" width="8" height="30" fill="#10b981"></rect>
+                                            <rect x="140" y="158" width="8" height="17" fill="#ef4444"></rect>
+                                            <rect x="160" y="153" width="8" height="22" fill="#ef4444"></rect>
+                                            <rect x="180" y="149" width="8" height="26" fill="#10b981"></rect>
+                                            <rect x="200" y="154" width="8" height="21" fill="#10b981"></rect>
+                                            <rect x="220" y="143" width="8" height="32" fill="#10b981"></rect>
+                                            <rect x="240" y="155" width="8" height="20" fill="#ef4444"></rect>
+                                            <rect x="260" y="151" width="8" height="24" fill="#10b981"></rect>
+                                            <rect x="280" y="157" width="8" height="18" fill="#ef4444"></rect>
+                                            <rect x="300" y="146" width="8" height="29" fill="#10b981"></rect>
+                                            <rect x="320" y="140" width="8" height="35" fill="#10b981"></rect>
+                                            <rect x="340" y="152" width="8" height="23" fill="#10b981"></rect>
+                                            <rect x="360" y="156" width="8" height="19" fill="#ef4444"></rect>
+                                            <rect x="380" y="144" width="8" height="31" fill="#10b981"></rect>
+                                            <rect x="400" y="138" width="8" height="37" fill="#10b981"></rect>
+                                        </g>
+                                        <!-- Candlesticks -->
+                                        <g stroke-width="1.6" stroke-linecap="round">
+                                            <line x1="24" y1="112" x2="24" y2="138" stroke="#ef4444"></line><rect x="20" y="118" width="8" height="14" rx="1" fill="#ef4444"></rect>
+                                            <line x1="44" y1="106" x2="44" y2="134" stroke="#10b981"></line><rect x="40" y="112" width="8" height="18" rx="1" fill="#10b981"></rect>
+                                            <line x1="64" y1="108" x2="64" y2="132" stroke="#ef4444"></line><rect x="60" y="113" width="8" height="12" rx="1" fill="#ef4444"></rect>
+                                            <line x1="84" y1="96" x2="84" y2="128" stroke="#10b981"></line><rect x="80" y="104" width="8" height="19" rx="1" fill="#10b981"></rect>
+                                            <line x1="104" y1="90" x2="104" y2="116" stroke="#10b981"></line><rect x="100" y="96" width="8" height="14" rx="1" fill="#10b981"></rect>
+                                            <line x1="124" y1="76" x2="124" y2="108" stroke="#10b981"></line><rect x="120" y="82" width="8" height="18" rx="1" fill="#10b981"></rect>
+                                            <line x1="144" y1="78" x2="144" y2="102" stroke="#ef4444"></line><rect x="140" y="84" width="8" height="12" rx="1" fill="#ef4444"></rect>
+                                            <line x1="164" y1="84" x2="164" y2="112" stroke="#ef4444"></line><rect x="160" y="91" width="8" height="14" rx="1" fill="#ef4444"></rect>
+                                            <line x1="184" y1="74" x2="184" y2="106" stroke="#10b981"></line><rect x="180" y="80" width="8" height="18" rx="1" fill="#10b981"></rect>
+                                            <line x1="204" y1="68" x2="204" y2="94" stroke="#10b981"></line><rect x="200" y="73" width="8" height="14" rx="1" fill="#10b981"></rect>
+                                            <line x1="224" y1="50" x2="224" y2="82" stroke="#10b981"></line><rect x="220" y="56" width="8" height="20" rx="1" fill="#10b981"></rect>
+                                            <line x1="244" y1="52" x2="244" y2="76" stroke="#ef4444"></line><rect x="240" y="57" width="8" height="13" rx="1" fill="#ef4444"></rect>
+                                            <line x1="264" y1="48" x2="264" y2="78" stroke="#10b981"></line><rect x="260" y="54" width="8" height="16" rx="1" fill="#10b981"></rect>
+                                            <line x1="284" y1="52" x2="284" y2="80" stroke="#ef4444"></line><rect x="280" y="58" width="8" height="14" rx="1" fill="#ef4444"></rect>
+                                            <line x1="304" y1="40" x2="304" y2="70" stroke="#10b981"></line><rect x="300" y="45" width="8" height="18" rx="1" fill="#10b981"></rect>
+                                            <line x1="324" y1="26" x2="324" y2="58" stroke="#10b981"></line><rect x="320" y="32" width="8" height="19" rx="1" fill="#10b981"></rect>
+                                            <line x1="344" y1="22" x2="344" y2="48" stroke="#10b981"></line><rect x="340" y="28" width="8" height="12" rx="1" fill="#10b981"></rect>
+                                            <line x1="364" y1="26" x2="364" y2="52" stroke="#ef4444"></line><rect x="360" y="31" width="8" height="13" rx="1" fill="#ef4444"></rect>
+                                            <line x1="384" y1="18" x2="384" y2="46" stroke="#10b981"></line><rect x="380" y="23" width="8" height="17" rx="1" fill="#10b981"></rect>
+                                            <line x1="404" y1="10" x2="404" y2="36" stroke="#10b981"></line><rect x="400" y="15" width="8" height="14" rx="1" fill="#10b981"></rect>
+                                        </g>
+                                        <!-- EMA Line -->
+                                        <path d="M12,126 C55,118 82,128 118,104 C154,82 184,92 222,74 C260,56 292,70 330,46 C362,28 386,36 408,24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"></path>
+                                        <!-- Live Price Line -->
+                                        <line x1="0" y1="22" x2="420" y2="22" stroke="#10b981" stroke-width="1" stroke-dasharray="4 4" opacity="0.65"></line>
+                                    </svg>
+                                    <div class="trading-arch-strip">
+                                        <span>6 Microservices</span>
+                                        <span>•</span>
+                                        <span>PostgreSQL Batch</span>
+                                        <span>•</span>
+                                        <span>OAuth2 / JWT</span>
+                                        <span>•</span>
+                                        <span>Lightweight Charts</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header-meta">
+                                <span class="project-tag">Featured • Real-Time Microservices</span>
+                                <span class="project-date">2026</span>
+                            </div>
+                            <h3 class="project-title">TradingView Web Platform</h3>
+                            <p class="project-desc">
+                                Real-time full-stack financial charting &amp; market data platform built on <strong>6 Spring Boot microservices</strong> (<code>service-registry</code>, <code>api-gateway</code>, <code>auth-user-service</code>, <code>history-service</code>, <code>market-streaming-service</code>, <code>market-ingestion-service</code>) and a <strong>Next.js 16 / React 19 / TypeScript</strong> frontend. Ingests live Binance WebSocket streams (<code>kline_1m</code>) fanned out over <code>/ws/market</code> through Spring Cloud Gateway WebFlux.
+                            </p>
+                            <div class="project-features-list">
+                                <span>✔ Live Binance WebSocket ingestion &amp; fan-out over Spring Cloud Gateway WebFlux</span>
+                                <span>✔ TradingView UDF-compatible REST APIs with PostgreSQL JDBC batching (<code>batch_size: 1000</code>)</span>
+                                <span>✔ Multi-provider OAuth2 login (Google, GitHub, LinkedIn) with signed JWT sessions</span>
+                                <span>✔ Lightweight Charts terminal: 6 styles, 7 indicators (EMA, SMA, BB, RSI, FVG, Volume), Fibonacci &amp; watchlists</span>
+                            </div>
+                            <div class="project-tech">
+                                <span>Java 21</span>
+                                <span>Spring Boot</span>
+                                <span>Spring Cloud Gateway</span>
+                                <span>Eureka</span>
+                                <span>PostgreSQL</span>
+                                <span>WebSocket</span>
+                                <span>OAuth2/JWT</span>
+                                <span>Docker</span>
+                                <span>Next.js</span>
+                                <span>TypeScript</span>
+                                <span>Tailwind CSS</span>
+                                <span>Lightweight Charts</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://tradingview-web-site-qrle.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-live">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                        <polyline points="15 3 21 3 21 9"></polyline>
+                                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                                    </svg>
+                                    <span>Live Demo</span>
+                                </a>
+                                <a href="https://github.com/Govindkalal84/tradingview-web-site" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-code">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                                    </svg>
+                                    <span>GitHub Code</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
                     <!-- Project 1: Salon Service Platform (Microservices / Full Stack) -->
                     <div class="project-card" data-category="microservices fullstack">
                         <div class="project-image-box">
@@ -387,6 +537,7 @@
                             </p>
                             <div class="project-features-list">
                                 <span>✔ 8 Loosely-coupled microservices</span>
+                                <span>✔ OAuth2 social login (Google, GitHub, LinkedIn) &amp; JWT</span>
                                 <span>✔ RabbitMQ event notifications</span>
                                 <span>✔ Multi-container Docker Compose</span>
                             </div>
@@ -394,6 +545,7 @@
                                 <span>Java 17</span>
                                 <span>Spring Boot 3</span>
                                 <span>Eureka</span>
+                                <span>OAuth2/JWT</span>
                                 <span>RabbitMQ</span>
                                 <span>Docker</span>
                                 <span>MySQL</span>

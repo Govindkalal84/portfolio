@@ -230,11 +230,12 @@ function initTypingEffect() {
     if (!textElement) return;
 
     const words = [
+        "Real-Time Trading Platforms",
         "Distributed Microservices", 
         "Spring Boot Backends", 
-        "Low-Latency gRPC & Kafka Pipelines", 
+        "Low-Latency WebSocket & Kafka Pipelines", 
         "Concurrency-Safe APIs",
-        "Responsive React Interfaces"
+        "Next.js & React Interfaces"
     ];
     let wordIndex = 0;
     let charIndex = 0;
